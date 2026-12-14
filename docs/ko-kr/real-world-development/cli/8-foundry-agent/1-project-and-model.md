@@ -91,7 +91,7 @@ Azure를 사용해 Backer Concierge를 호스팅하고 Copilot CLI로 작업을 
 1. Copilot CLI로 돌아가 다음을 입력합니다.
 
     ```text
-    Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+    프로젝트 종속성을 설치하고 데이터베이스를 시드한 다음 기존 db:export 스크립트를 실행합니다. 명령 출력과 db/catalog.json의 구조 및 근거 한계를 요약해서 보여 줍니다.
     ```
 
     Copilot은 다음에 해당하는 명령을 실행해야 합니다.
@@ -126,7 +126,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 1. Copilot에 프로젝트 생성을 요청합니다. 리소스 생성을 승인하기 전에 선택한 구독, 지역, 할당량, 예상 비용을 확인합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to create a public Foundry project for this project. Use the resource group rg-tailspin-toys and project name tailspin-toys.
+    Microsoft Foundry 스킬을 사용해 이 프로젝트를 위한 공개 Foundry 프로젝트를 만듭니다. 리소스 그룹은 rg-tailspin-toys, 프로젝트 이름은 tailspin-toys를 사용합니다.
     ```
 
     ![공개 Foundry 프로젝트 생성하기](../../../../_images/cli-8-create-foundry-project.png)
@@ -134,7 +134,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 2. 프로젝트가 준비되면 Copilot에 모델 추천을 요청합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to recommend two or three current chat models available in the tailspin-toys project for the Backer Concierge acceptance criteria in the issue titled "Add a Backer Concierge assistant for catalog questions". Prioritize low latency, instruction following, grounding fidelity, available quota, and models that aren't approaching retirement. There is no complex math or multi-step planning. Explain the tradeoffs and wait for me to choose a model from the recommended options.
+    Microsoft Foundry 스킬을 사용해 "Add a Backer Concierge assistant for catalog questions" 이슈의 Backer Concierge 승인 기준에 맞는 tailspin-toys 프로젝트의 현재 채팅 모델 두세 개를 추천합니다. 낮은 지연 시간, 지침 준수, 근거 충실도, 사용 가능한 할당량, 은퇴가 임박하지 않은 모델을 우선합니다. 복잡한 계산이나 다단계 계획은 필요 없습니다. 장단점을 설명하고 추천 옵션에서 제가 모델을 선택할 때까지 기다립니다.
     ```
 
     Copilot이 추천 옵션 중에서 모델을 선택하도록 요청할 수 있습니다.
@@ -146,7 +146,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 3. 추천 옵션 중에서 모델을 선택한 뒤 Copilot에 선택한 모델의 배포를 요청합니다. 배포를 승인하기 전에 용량과 비용을 검토합니다.
 
     ```text
-    Deploy the model we selected to the tailspin-toys Foundry project and use the model name as the deployment name. Choose an SKU with available quota, ask me to confirm the capacity before deployment. After deployment, show me the deployment status.
+    선택한 모델을 tailspin-toys Foundry 프로젝트에 배포하고 모델 이름을 배포 이름으로 사용합니다. 사용 가능한 할당량이 있는 SKU를 선택하고 배포 전에 용량 확인을 요청합니다. 배포 후 배포 상태를 보여 줍니다.
     ```
 
     ![선택한 모델 배포하기](../../../../_images/cli-8-deploy-foundry-model.png)

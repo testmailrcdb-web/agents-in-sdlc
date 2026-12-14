@@ -44,7 +44,7 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 4. **Create new hosted agents** 미리 보기에서 다음을 입력합니다.
 
    ```plaintext
-   Scaffold a hosted agent named Backer Concierge in agent/backer-concierge, connected to the tailspin-toys project and the model deployment I just confirmed. Use Microsoft Agent Framework with the Responses API. Ground it in db/catalog.json and ensure it meets the acceptance criteria in this issue. Keep a single azure.yaml at the repository root with the hosted-agent service pointing to agent/backer-concierge. Make sure the deployed agent includes the catalog data it needs, and add focused tests.
+   방금 확인한 tailspin-toys 프로젝트와 모델 배포에 연결된 호스팅 에이전트 Backer Concierge를 agent/backer-concierge에 스캐폴드합니다. Microsoft Agent Framework와 Responses API를 사용합니다. db/catalog.json에 근거하고 이 이슈의 승인 기준을 충족하게 합니다. 호스팅 에이전트 서비스가 agent/backer-concierge를 가리키는 azure.yaml 하나만 리포지토리 루트에 둡니다. 배포된 에이전트에 필요한 카탈로그 데이터를 포함하고 집중 테스트를 추가합니다.
    ```
 
    Canvas는 프롬프트와 현재 구독 및 Foundry 프로젝트 컨텍스트를 Copilot에 전달합니다. Agent Framework + Responses API 샘플을 검색하며, **Agent with Local Tools (Responses, Agent Framework, Python)** 같은 선택 항목이 나타날 수 있습니다.
